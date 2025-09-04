@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_sql/Principal.dart';
+
 
 void main() {
   runApp(const MyApp());
@@ -17,6 +19,6 @@ class MyApp extends StatelessWidget {
         theme: ThemeData(
           primarySwatch: Colors.orange,
         ),
-        home: const Principal ());
+        home: const Principal());
   }
     }
